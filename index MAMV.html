@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+    </style>
+    <title>Mi CV - Landing Page</title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <details class="accordion-nav">
+                <summary class="nav-link">Menú</summary>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#linktree" class="nav-link">Mis Redes</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </details>
+        </nav>
+    </header>
+
+    <section id="inicio" class="section profile-section">
+        <div class="profile-container">
+            <img src="Lobo.jpg" alt="Lobo.jpg" class="profile-photo">
+            <h1 class="profile-name">Maria Angelica Metaute Vega</h1>
+            <p class="profile-summary">
+                Soy estudiante de grado 11-3, con formación en cajero de servicio financiero y secretariado. Me destaco
+                por ser empática, alegre y comprometida con lo que hago. Además de mis estudios, me interesa aprender
+                sobre música y arte, ya que me inspiran a expresar mi creatividad. Siempre busco crecer, superar retos y
+                aportar con dedicación y optimismo en cada experiencia.</p>
+            <div class="contact-info">
+                <p><strong>Correo:</strong><a href="mariaangelicametaute@gmail.com">mariaangelicametaute@gmail.com</a>
+                </p>
+                <p><strong>Teléfono:</strong><a href="http://wa.me/+57" target="_blank" rel="noopener noreferrer">+57
+                        3112897830</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Estudios y Experiencia</h2>
+        <div class="section-content">
+            <h3>Estudios Realizados</h3>
+            <ul class="list">
+                <li>
+                    <h4>Secretariado General | Institución Educativa CASD José Prudencio Padilla.</h4>
+                    <p>Secretariado General | Año de Finalización: 2025.</p>
+                    <P>Descripción: Capacitación en procesos administrativos, redacción de documentos, gestión de
+                        archivos y apoyo en labores de oficina.</p>
+                </li>
+                <li>
+                    <h4>Cajero de Servicio Financiero | Corpotres.</h4>
+                    <p>Cajero de Servicio Financiero | Año de Finalización: 2024.</p>
+                    <p>Descripción: Formación en la gestión de operaciones financieras, servicio al cliente y manejo de
+                        transacciones bancarias de manera responsable y organizada.</p>
+                </li>
+            </ul>
+
+            <h3>Experiencia Laboral</h3>
+            <ul class="list">
+                <li>
+                    <h4>Prácticas de Cajero de Servicio Financiero | Corpotres.</h4>
+                    <p>Agosto 2023 - Noviembre 2024. <br>Descripción: Realicé prácticas en procesos de caja, atención al
+                        cliente y manejo de operaciones financieras, aplicando los conocimientos adquiridos en la
+                        formación académica.</p>
+                </li>
+                <li>
+                    <h4>Prácticas de Secretariado General | Institución Educativa CASD José Prudencio Padilla.</h4>
+                    <p>Febrero 2024 - Presente. <br>Descripción: Apoyo en la organización de archivos, redacción de
+                        documentos, elaboración de informes y gestión de procesos administrativos dentro del área
+                        académica y administrativa.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section skills-section">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="skills-container">
+            <div class="skill-group">
+                <h3>Habilidades Técnicas</h3>
+                <ul class="list-inline">
+                    <li>Manejo de Caja y Transacciones Financieras</li>
+                    <li>Procesos Administrativos</li>
+                    <li>Redacción de Documentos</li>
+                    <li>Organización de Archivos</li>
+                    <li>Atención al Cliente</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Habilidades Blandas</h3>
+                <ul class="list-inline">
+                    <li>Empatía</li>
+                    <li>Trabajo en Equipo</li>
+                    <li>Comunicación Efectiva</li>
+                    <li>Responsabilidad</li>
+                    <li>Aprendizaje Rápido</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="linktree" class="section linktree-section">
+        <h2 class="section-title">Mis Redes y Proyectos</h2>
+        <div class="linktree-container">
+            <img src="Lobo.jpg" apt="Lobo.jpg" class="profile-photo">
+            <a href="https://www.tiktok.com" target="_blank" class="linktree-link"><strong>tiktok</strong></a>
+            <a href="URL_LINKEDIN" target="_blank" class="linktree-link"><strong>LinkedIn</strong></a>
+            <a href="URL_PORTAFOLIO" target="_blank" class="linktree-link"><strong>Portafolio</strong></a>
+        </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+        <h2 class="section-title">Contáctame</h2>
+        <form action="https://formspree.io/f/tu-email-de-formspree" method="POST" class="contact-form">
+            <input type="text" name="nombre" placeholder="Tu Nombre" required>
+            <input type="email" name="_replyto" placeholder="Tu Correo Electrónico" required>
+            <textarea name="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+            <button type="submit" class="submit-button">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Maria Angelica Metaute Vega <br> Todos los derechos reservados.</p>
+        <p>Desde el ❤️ del CASD para todo el mundo</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
